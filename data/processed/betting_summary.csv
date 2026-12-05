@@ -1,0 +1,4 @@
+strategy,bets,win_rate,final_bankroll,profit,lowest_bankroll
+"Flat, every game",1215,0.486,132.727,-867.273,92.727
+"Flat, edge 3+ points",480,0.523,991.818,-8.182,883.636
+Quarter Kelly,1010,0.485,52.624,-947.376,46.419

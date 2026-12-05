@@ -1,0 +1,14 @@
+# Environments
+venv/
+.venv/
+
+# Python / Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Third-party odds file from Kaggle: download it yourself (see README)
+data/raw/nba_2008-2026.csv
